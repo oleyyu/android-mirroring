@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- A phone in front of a laptop -->
+    <path android:fillColor="#FFF" android:pathData="M4,4h15a2,2 0 0 1 2,2v2h-2v-2h-15v10h8v2h1v2h-12v-2h1v-12a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FFF" android:pathData="M16,9.500h5a1.500,1.500 0 0 1 1.500,1.500v8.500a1.500,1.500 0 0 1 -1.500,1.500h-5a1.500,1.500 0 0 1 -1.500,-1.500v-8.500a1.500,1.500 0 0 1 1.500,-1.500z" />
+</vector>

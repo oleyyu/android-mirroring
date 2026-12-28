@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- See app/src/sys/darwin/awdl_helper.c. Started on demand, by the connection of the app. -->
+<plist version="1.0">
+<dict>
+    <key>Label</key><string>local.scrcpy.mirroring.awdl</string>
+    <key>BundleProgram</key><string>Contents/MacOS/awdl-helper</string>
+    <key>MachServices</key>
+    <dict>
+        <key>local.scrcpy.mirroring.awdl</key><true/>
+    </dict>
+    <key>AssociatedBundleIdentifiers</key>
+    <array><string>local.scrcpy.mirroring</string></array>
+</dict>
+</plist>

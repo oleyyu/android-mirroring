@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Mirroring</string>
+    <string name="main_switch">Allow mirroring to your Mac</string>
+    <string name="status_checking">Checking\u2026</string>
+    <string name="status_ready">Ready to connect</string>
+    <string name="status_no_wifi">Not connected to Wi\u2011Fi</string>
+    <string name="summary_no_wifi">Mirroring starts working again as soon as you join an allowed network</string>
+    <string name="status_not_set_up">Connect to your Mac once</string>
+    <string name="summary_not_set_up">Mirror this phone from your Mac once to finish the setup, then try again.\n\nRooted? Allow it in KernelSU or Magisk instead.</string>
+    <string name="status_system">Android does this for you</string>
+    <string name="summary_system">In Developer options, turn on Wireless debugging and tick \u201cAlways allow on this network\u201d. It then turns back on by itself on that network.</string>
+    <string name="summary_not_allowed">Tap Allow, then tick \u201cAlways allow on this network\u201d</string>
+    <string name="open">Open</string>
+    <string name="note_on_no_root">Wireless debugging turns on by itself on the networks where you ticked \u201cAlways allow on this network\u201d. Only computers you\u2019ve already paired can connect.</string>
+    <string name="tile_not_set_up">Setup needed</string>
+    <string name="tile_system">Managed by Android</string>
+    <string name="status_not_allowed">Network not allowed yet</string>
+    <string name="status_failed">Couldn\u2019t turn on wireless debugging</string>
+    <string name="summary_failed">Check that Developer options are on, then try again</string>
+    <string name="allow">Allow</string>
+    <string name="retry">Try again</string>
+    <string name="networks_title">Allowed networks</string>
+    <string name="remove">Remove %s</string>
+    <string name="note_off">Turns on wireless debugging for you, so you can open Android Mirroring on your Mac without going to Developer options.</string>
+    <string name="note_on">Wireless debugging turns on by itself on these networks. Only computers you\u2019ve already paired can connect.</string>
+    <string name="tile_label">Mac mirroring</string>
+    <string name="tile_on">Ready</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_starting">Turning on\u2026</string>
+    <string name="hotspot">Mirror over hotspot</string>
+    <string name="summary_hotspot">Without Wi\u2011Fi: turn on the hotspot, then join it from your Mac</string>
+    <string name="hotspot_ready">Hotspot</string>
+    <string name="mac_keyboard">Mac keyboard (mirroring)</string>
+    <string name="drop_text_name">Text.txt</string>
+</resources>
