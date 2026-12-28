@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="assets/logo.png" width="160" height="160" alt="Logo" />
+
 # Android Mirroring
 
-[简体中文](README.zh-CN.md)
+**🚧 Under Development**
+
+<a href="README.zh-CN.md">简体中文</a>
+
+</div>
 
 Mirror and control your Android phone from your Mac, in a native window similar
 to iPhone Mirroring. Based on [scrcpy](https://github.com/Genymobile/scrcpy).

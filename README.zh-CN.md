@@ -1,6 +1,14 @@
+<div align="center">
+
+<img src="assets/logo.png" width="160" height="160" alt="Logo" />
+
 # Android Mirroring（安卓镜像）
 
-[English](README.md)
+**🚧 Under Development（开发中）**
+
+<a href="README.md">English</a>
+
+</div>
 
 在 Mac 上镜像并操控你的 Android 手机，使用类似「iPhone 镜像」的原生窗口。基于
 [scrcpy](https://github.com/Genymobile/scrcpy)。
